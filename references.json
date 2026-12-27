@@ -1,0 +1,18 @@
+[
+  {
+    "label": "効果音ラボ：沉稳女声·日语应用播报",
+    "categories": ["数字","倒计时","时间","星期","方向","操作提示"],
+    "page": "https://soundeffect-lab.info/sound/voice/info-lady1.html",
+    "terms":"https://soundeffect-lab.info/agreement/",
+    "mode":"reference-only",
+    "note":"可按站规作为作品中的使用素材；本站禁止音频素材再分发、直链和 AI 训练。这里没有原音频或批量下载器。"
+  },
+  {
+    "label": "The Sounds Resource：原游戏提取音效浏览",
+    "categories": ["原游戏音效","游戏对白","街机音效设计参考"],
+    "page": "https://sounds.spriters-resource.com/browse/games/page-4/?consoles%5B0%5D=2&sortby=2&dir=1",
+    "terms":"https://sounds.spriters-resource.com/page/help/",
+    "mode":"reference-only",
+    "note":"原版权归权利人，站方说明不能给用户授权。只作参考；不纳入可用音频池，不提供原音下载。"
+  }
+]

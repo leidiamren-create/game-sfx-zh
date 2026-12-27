@@ -1,6 +1,6 @@
 # 游戏音效素材库 · Game SFX ZH
 
-收录 **926 条 CC0 游戏音效**，按用途分为 10 类。附中文目录、离线检索脚本和 AI 调用技能，不含背景音乐。
+收录 **1,031 条 CC0 游戏音效**，按用途分为 11 类。附中文目录、离线检索脚本和 AI 调用技能，不含背景音乐。
 
 ## 音效分类
 
@@ -8,10 +8,11 @@
 | --- | ---: | --- |
 | 打击碰撞 | 151 | 命中、碰撞、材质撞击 |
 | 脚步 | 45 | 草地、混凝土等不同地面的走路声 |
-| 界面提示 | 132 | 点击、返回、确认、菜单提示 |
+| 界面提示 | 183 | 按钮点击、鼠标松开、悬停、开关、菜单反馈 |
 | 奖励道具 | 61 | 拾取、金币、强化 |
 | 跳跃移动 | 36 | 跳跃、弹跳、挥动 |
 | 爆炸 | 2 | 爆破和炸弹反馈 |
+| 桌游拟音 | 54 | 洗牌、发牌、掷骰子、筹码碰撞 |
 | 场景拟音 | 47 | 开关门、翻书、道具操作 |
 | 角色叫声 | 32 | 复古角色、怪物和机器人短叫声 |
 | 复古射击 | 71 | 街机开火、激光、发射 |
@@ -25,7 +26,7 @@
 
 ## 使用
 
-1. 解压 `cc0-audio-kenney.zip`、`cc0-audio-retro.zip` 和 `ai-skill-and-licenses.zip` 到仓库根目录，使目录结构为 `audio/类别/文件名`。
+1. 解压 `cc0-audio-kenney.zip`、`cc0-audio-retro.zip`、`cc0-audio-expansion.zip` 和 `ai-skill-and-licenses.zip` 到仓库根目录，使目录结构为 `audio/类别/文件名`。
 2. 用 Python 3.9+ 搜名字、用途或类别，不需要 API 密钥、额外依赖或网络：
 
 ```bash
@@ -48,3 +49,5 @@ AI/Codex 可以直接读取 `game-sfx-library/SKILL.md` 调用命令；如需全
 - <https://kenney.nl/assets/sci-fi-sounds>
 - <https://kenney.nl/assets/rpg-audio>
 - <https://opengameart.org/content/512-sound-effects-8-bit-style>
+- <https://kenney.nl/assets/ui-audio>
+- <https://kenney.nl/assets/casino-audio>
